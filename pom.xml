@@ -29,7 +29,7 @@
         <surefire.version>3.6.1</surefire.version>
         <jacoco.version>0.8.15</jacoco.version>
         <!-- Вариант 15 (GitHub Actions): минимальное покрытие строк. Для демонстрации ошибки поставьте 0.99 -->
-        <jacoco.minimum.coverage>0.60</jacoco.minimum.coverage>
+        <jacoco.minimum.coverage>0.99</jacoco.minimum.coverage>
     </properties>
 
     <dependencies>
