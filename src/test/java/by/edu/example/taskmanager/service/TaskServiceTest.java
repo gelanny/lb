@@ -22,7 +22,6 @@ class TaskServiceTest {
 
     @Test
     void createAssignsIdNormalizesTextAndDefaultsPriority() {
-        org.junit.jupiter.api.Assertions.fail("Intentional test failure");
         Task created = service.create("  Prepare CI lab  ", "  Maven and JUnit  ");
         assertEquals(1L, created.id());
         assertEquals("Prepare CI lab", created.title());
