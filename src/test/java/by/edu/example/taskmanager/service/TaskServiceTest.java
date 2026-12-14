@@ -31,6 +31,13 @@ class TaskServiceTest {
         assertNotNull(created.createdAt());
     }
 
+@Test
+void priorityShouldBeNormal() {
+    String actual = "LOW";
+    assertEquals("NORMAL", actual);
+}
+
+
     @Test
     void createAcceptsEachPriority() {
         for (TaskPriority priority : TaskPriority.values()) {
