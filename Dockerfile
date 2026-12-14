@@ -1,0 +1,6 @@
+# Необязательный образ для Docker-задания из пособия (запуск: workflow_dispatch, run_docker=true)
+FROM eclipse-temurin:21-jre
+WORKDIR /app
+COPY target/task-manager-cicd-1.0.0.jar app.jar
+EXPOSE 8080
+ENTRYPOINT ["java","-jar","/app/app.jar"]
